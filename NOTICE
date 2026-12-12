@@ -1,0 +1,24 @@
+VYBORA — Open Source Attribution & License Notice
+==================================================
+
+VYBORA is developed, customized, and maintained by Nilesh Kumar Nayak.
+
+Started life as a fork of Mochy Music by realidkroo:
+https://github.com/realidkroo/mochy-music
+
+VYBORA does NOT claim original authorship of the entire underlying codebase.
+All original copyrights, trademarks, credits, and open-source licenses remain
+intact in accordance with the GNU General Public License v3.0 (GPL-3.0).
+
+Upstream Projects Credited & Honored:
+- Mochy Music by realidkroo (https://github.com/realidkroo/mochy-music) — GPL-3.0
+- ViviMusic by vivizzz007 (https://github.com/vivizzz007/vivi-music) — GPL-3.0
+- Metrolist by Mostafa Alagamy (https://github.com/mostafaalagamy/Metrolist) — GPL-3.0
+- See README.md and app/src/main/assets/licenses/third_party_notices.txt for the
+  complete list of upstream projects, APIs, and third-party notices.
+
+License:
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU General Public License as published by
+the Free Software Foundation, either version 3 of the License, or
+(at your option) any later version. See LICENSE for the full text.

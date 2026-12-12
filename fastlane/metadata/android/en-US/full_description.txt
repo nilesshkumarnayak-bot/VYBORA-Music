@@ -1,0 +1,19 @@
+VYBORA is an open-source Material 3 music player for Android, developed and customized by Nilesh Kumar Nayak.
+
+Built on top of Mochy Music by realidkroo (https://github.com/realidkroo/mochy-music) under the GNU General Public License v3.0 (GPL-3.0), with upstream foundations from ViviMusic and Metrolist.
+
+<br><b>Features:</b>
+
+- Play songs from YT/YT Music without ads
+- Background playback
+- Search songs, videos, albums, and playlists from YouTube Music
+- Library management
+- Cache and download songs for offline playback
+- Synchronized lyrics
+- Skip silence
+- Audio normalization
+- Dynamic theme
+- Localization
+- Android Auto support
+- Personalized quick picks
+- Material 3

@@ -1,0 +1,17 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="128"
+    android:viewportHeight="139">
+    <!-- VYBORA V-note monochrome mark (aligned to LaunchIntro MarkOffset 53.5,48) -->
+    <group
+        android:translateX="-53.5"
+        android:translateY="-48">
+        <path
+            android:pathData="M58.65,80.40 L82.28,80.40 L112.68,130.97 L143.54,71.97 C153.77,79.95 184.33,87.77 170.03,115.17 C175.90,101.32 166.56,93.04 145.79,91.09 C141.28,103.58 136.46,118.63 130.74,130.67 L110.58,163.03 Z"
+            android:fillColor="#FFFFFF" />
+        <path
+            android:pathData="M163.70,130.63 A17.64,13.71 -23.9 0,1 131.44,144.93 A17.64,13.71 -23.9 0,1 163.70,130.63 Z"
+            android:fillColor="#FFFFFF" />
+    </group>
+</vector>
