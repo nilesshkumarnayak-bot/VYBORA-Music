@@ -900,16 +900,14 @@ fun ProfileScreen(navController: NavController) {
                                 modifier = Modifier.weight(1f),
                             )
                         }
-                        Spacer(Modifier.height(12.dp))
-                        MascotBannerCard(
-                            mascotRes = R.drawable.mochy_box,
-                            title = stringResource(R.string.profile_module_store),
-                            onClick = {
-                                navController.navigate(
-                                    if (ModuleFeed.FeedUrl.isNotBlank()) ModuleBrowserRoute else "modules",
-                                )
-                            },
-                        )
+                        if (ModuleFeed.FeedUrl.isNotBlank()) {
+                            Spacer(Modifier.height(12.dp))
+                            MascotBannerCard(
+                                mascotRes = R.drawable.mochy_box,
+                                title = stringResource(R.string.profile_module_store),
+                                onClick = { navController.navigate(ModuleBrowserRoute) },
+                            )
+                        }
 
                         Spacer(Modifier.height(26.dp))
                         SectionHeading(stringResource(R.string.profile_section_mochy_stuff))
@@ -917,30 +915,23 @@ fun ProfileScreen(navController: NavController) {
                             hasUpdate = hasUpdate,
                             onCardClick = { zoomOutState.showUpdateSheet(updateState, onOpenDevSpace = openDevSpace) },
                         )
-                        Spacer(Modifier.height(12.dp))
-                        MascotBannerCard(
-                            mascotRes = R.drawable.mochy_discord,
-                            eyebrow = stringResource(R.string.profile_join_bar_eyebrow),
-                            title = stringResource(R.string.profile_join_bar_title),
-                            contentDescription = stringResource(R.string.profile_discord_cd),
-                            onClick = { context.openDevUrl(DiscordUrl) },
-                        )
+                        if (DiscordUrl.isNotBlank()) {
+                            Spacer(Modifier.height(12.dp))
+                            MascotBannerCard(
+                                mascotRes = R.drawable.mochy_discord,
+                                eyebrow = stringResource(R.string.profile_join_bar_eyebrow),
+                                title = stringResource(R.string.profile_join_bar_title),
+                                contentDescription = stringResource(R.string.profile_discord_cd),
+                                onClick = { context.openDevUrl(DiscordUrl) },
+                            )
+                        }
                         Spacer(Modifier.height(12.dp))
                         DeveloperCard(onClick = { zoomOutState.showAboutSheet(onOpenDevSpace = openDevSpace) })
                         Spacer(Modifier.height(12.dp))
-                        Row(
-                            horizontalArrangement = Arrangement.spacedBy(12.dp),
+                        PlaygroundTile(
+                            onClick = { navController.navigate(DevPlaygroundRoute) },
                             modifier = Modifier.fillMaxWidth(),
-                        ) {
-                            SupportTile(
-                                onClick = { zoomOutState.showSupportSheet() },
-                                modifier = Modifier.weight(1f),
-                            )
-                            PlaygroundTile(
-                                onClick = { navController.navigate(DevPlaygroundRoute) },
-                                modifier = Modifier.weight(1f),
-                            )
-                        }
+                        )
                         Spacer(Modifier.height(180.dp))
                     }
                     },

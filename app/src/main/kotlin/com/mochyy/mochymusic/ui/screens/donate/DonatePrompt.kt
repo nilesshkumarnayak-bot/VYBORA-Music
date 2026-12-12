@@ -60,6 +60,13 @@ private const val AppOpenSettleMs = 2_000L
 /** place once inside PopupSheetHost's content, enabled = false (setup wizard still up) holds everything */
 @Composable
 fun DonatePromptScheduler(enabled: Boolean) {
+    // Donate prompts disabled in VYBORA
+    return
+}
+
+@Suppress("unused")
+@Composable
+private fun DisabledDonatePromptScheduler(enabled: Boolean) {
     val context = LocalContext.current
     val playerConnection = LocalPlayerConnection.current
     val lifecycle = LocalLifecycleOwner.current.lifecycle

@@ -118,10 +118,10 @@ fun UpdatePromptSheet(
                     .background(CardSurface)
             ) {
                 Icon(
-                    painter = painterResource(R.drawable.ic_mochy_mark),
-                    contentDescription = null,
-                    tint = Color.White,
-                    modifier = Modifier.size(52.dp),
+                    painter = painterResource(R.drawable.ic_vybora_mark),
+                    contentDescription = "VYBORA",
+                    tint = Color.Unspecified,
+                    modifier = Modifier.size(54.dp),
                 )
             }
 

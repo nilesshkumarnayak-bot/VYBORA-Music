@@ -59,6 +59,7 @@ import com.mochyy.mochymusic.R
 import com.mochyy.mochymusic.core.updater.GithubOwner
 import com.mochyy.mochymusic.core.updater.GithubRepo
 import com.mochyy.mochymusic.core.updater.GithubRepoUrl
+import com.mochyy.mochymusic.core.updater.UpstreamRepoUrl
 import com.mochyy.mochymusic.ui.component.PopupSheetState
 import com.mochyy.mochymusic.ui.component.RemoteFocus
 import com.mochyy.mochymusic.ui.component.pressBounce
@@ -120,24 +121,14 @@ private val VyboraDev =
         fallbackAvatar = R.drawable.ic_vybora_logo,
     )
 
-private val LeadDevs =
-    listOf(
-        LeadDevEntry(
-            name = "Roo",
-            githubUser = "realidkroo",
-            devSpaceIndex = 1,
-            fallbackAvatar = R.drawable.frame_51_3,
-        ),
-        LeadDevEntry(
-            name = "key",
-            githubUser = "realkeichi",
-            devSpaceIndex = 2,
-            fallbackAvatar = R.drawable.dev_keycii,
-        ),
-    )
-
 private val BaseCredits =
     listOf(
+        CreditEntry(
+            name = "Mochy Music (realidkroo)",
+            subtitle = "Upstream project VYBORA is forked from (GPL-3.0)",
+            githubUser = "realidkroo",
+            url = "https://github.com/realidkroo/mochy-music",
+        ),
         CreditEntry(
             name = "vivizzz007",
             subtitle = "Vivimusic dev, The base of this app",
@@ -494,11 +485,6 @@ private fun ColumnScope.AboutSheetContent(
     val installed = shortVersion(BuildConfig.VERSION_NAME)
     val scrollState = rememberScrollState()
     val ringScrollRangePx = with(LocalDensity.current) { 180.dp.toPx() }
-    var contributors by remember { mutableStateOf(cachedContributors ?: FallbackContributors) }
-
-    LaunchedEffect(Unit) {
-        contributors = fetchContributors()
-    }
 
     // the page starts under the sheet's handle now, so the ring and the first row sit that much lower
     val room = sheetHandleRoom()
@@ -613,12 +599,12 @@ private fun ColumnScope.AboutSheetContent(
             Spacer(Modifier.height(8.dp))
             Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
                 AboutPillRow(
-                    text = stringResource(R.string.about_support_me),
-                    onClick = { popup.showSupportSheet() },
+                    text = stringResource(R.string.about_vybora_github),
+                    onClick = { context.openUrl(GithubRepoUrl) },
                 )
                 AboutPillRow(
                     text = stringResource(R.string.about_github),
-                    onClick = { context.openUrl(GithubRepoUrl) },
+                    onClick = { context.openUrl(UpstreamRepoUrl) },
                 )
             }
 
@@ -642,29 +628,6 @@ private fun ColumnScope.AboutSheetContent(
                     showArrow = true,
                     onClick = { onOpenDevSpace(VyboraDev.devSpaceIndex) },
                 )
-            }
-
-            Spacer(Modifier.height(18.dp))
-            SectionHeader(stringResource(R.string.about_meet_original_devs))
-            Spacer(Modifier.height(8.dp))
-            Column(
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .clip(RoundedCornerShape(24.dp))
-                        .background(MenuRowSurface)
-                        .padding(vertical = 6.dp),
-            ) {
-                LeadDevs.forEach { dev ->
-                    PersonRow(
-                        name = dev.name,
-                        subtitle = stringResource(R.string.about_based_on_mochy),
-                        avatarUrl = githubAvatarUrl(dev.githubUser),
-                        fallbackRes = dev.fallbackAvatar,
-                        showArrow = true,
-                        onClick = { onOpenDevSpace(dev.devSpaceIndex) },
-                    )
-                }
             }
 
             Spacer(Modifier.height(18.dp))
@@ -723,28 +686,6 @@ private fun ColumnScope.AboutSheetContent(
                     text = stringResource(R.string.about_more_license),
                     onClick = { popup.showLicenseSheet() },
                 )
-            }
-
-            Spacer(Modifier.height(18.dp))
-            SectionHeader(stringResource(R.string.about_cool_contributors))
-            Spacer(Modifier.height(8.dp))
-            Column(
-                modifier =
-                    Modifier
-                        .fillMaxWidth()
-                        .clip(RoundedCornerShape(24.dp))
-                        .background(MenuRowSurface)
-                        .padding(vertical = 6.dp),
-            ) {
-                contributors.forEach { contributor ->
-                    PersonRow(
-                        name = contributor.login,
-                        subtitle = null,
-                        avatarUrl = contributor.avatarUrl,
-                        showArrow = false,
-                        onClick = { context.openUrl(contributor.profileUrl) },
-                    )
-                }
             }
             Spacer(Modifier.height(8.dp))
         }

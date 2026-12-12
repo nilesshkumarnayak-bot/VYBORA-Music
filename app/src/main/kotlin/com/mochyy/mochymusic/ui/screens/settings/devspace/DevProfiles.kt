@@ -71,28 +71,12 @@ internal data class DevPerson(
 internal val DevPeople = listOf(
     DevPerson(
         name = "Nilesh Kumar Nayak",
-        bio = "Developer & creator of the VYBORA edition. Built on top of Mochy Music (GPL-3.0) with custom branding, visual identity, and open-source compliance.",
+        bio = "Developer & creator of VYBORA. Built on top of Mochy Music (GPL-3.0) with custom branding, visual identity, and GitHub auto-updates.",
         avatar = R.drawable.ic_vybora_logo,
         takesDonations = false,
         socials = listOf(
-            DevSocial("GitHub", "https://github.com/nilesshkumarnayak-bot"),
+            DevSocial("GitHub", "https://github.com/nilesshkumarnayak-bot/VYBORA-Music"),
         ),
-    ),
-    DevPerson(
-        name = "idkroo",
-        bio = "ui ux guy here uhh idk what to write here, pls star the repo (Original Mochy Music creator)",
-        avatar = R.drawable.frame_51_3,
-        takesDonations = true,
-        socials = listOf(
-            DevSocial("Instagram", InstagramUrl),
-            DevSocial("Discord", DiscordUrl),
-            DevSocial("Threads", ThreadsUrl),
-        ).filter { it.url.isNotBlank() },
-    ),
-    DevPerson(
-        name = "Keycii",
-        bio = "Hi hello hi (Original Mochy Music dev)",
-        avatar = R.drawable.dev_keycii,
     ),
 )
 

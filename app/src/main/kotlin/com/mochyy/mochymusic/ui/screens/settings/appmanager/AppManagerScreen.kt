@@ -158,7 +158,11 @@ fun AppManagerScreen(
                     addModules = {
                         overlay.showFindModulesSheet(
                             viewModel = modulesViewModel,
-                            onOpenStore = { navController.navigate(ModuleBrowserRoute) },
+                            onOpenStore = if (com.mochyy.mochymusic.modules.browser.ModuleFeed.FeedUrl.isNotBlank()) {
+                                { navController.navigate(ModuleBrowserRoute) }
+                            } else {
+                                null
+                            },
                         ) { id -> openModule(id) }
                     },
                     openPack = { navController.navigate(moduleCategoryRoute(ModuleCategory.Packs)) },

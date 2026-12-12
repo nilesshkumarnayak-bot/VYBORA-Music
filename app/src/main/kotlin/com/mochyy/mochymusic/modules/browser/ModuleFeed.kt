@@ -403,8 +403,8 @@ class ModuleFeed @Inject constructor(
     }
 
     companion object {
-        // the worker's address (see the mochy-module-feed project); blank makes the browser say it isn't set up
-        const val FeedUrl = "https://feed.mochy.fun"
+        // blank disables the official-only Module Store browser and hides its fork warning
+        const val FeedUrl = ""
         // Discord OAuth2 callback is registered on the workers.dev host; /login shares the same worker and session store
         const val LoginUrl = "https://mochy-module-feed.mochyy.workers.dev"
         // public r2 host for store icons and pictures so image loads skip the worker
@@ -423,7 +423,7 @@ class ModuleFeed @Inject constructor(
         private val PostIdPattern = Regex("^\\d+$")
         private val ItemIdPattern = Regex("^[A-Za-z0-9_-]{1,128}$")
         // only the feed's own icon and picture addresses, never anything else on its host
-        private val OwnPicturePattern = Regex("^(" + Regex.escape(FeedUrl) + "|" + Regex.escape(AssetsUrl) + ")/(icons/\\d+|pictures/\\d+/\\w+)$")
+        private val OwnPicturePattern = Regex("^(" + Regex.escape(FeedUrl.ifBlank { AssetsUrl }) + "|" + Regex.escape(AssetsUrl) + ")/(icons/\\d+|pictures/\\d+/\\w+)$")
 
         /** true for a store icon, banner or preview the feed serves itself; modules stay locked out of the feed, but the store still shows these */
         fun isOwnPicture(url: String?): Boolean = url != null && FeedUrl.isNotBlank() && OwnPicturePattern.matches(url)
