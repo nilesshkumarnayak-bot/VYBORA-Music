@@ -623,7 +623,7 @@ private fun ColumnScope.AboutSheetContent(
                 PersonRow(
                     name = VyboraDev.name,
                     subtitle = stringResource(R.string.about_developer_subtitle),
-                    avatarUrl = githubAvatarUrl(VyboraDev.githubUser),
+                    avatarUrl = "",
                     fallbackRes = VyboraDev.fallbackAvatar,
                     showArrow = true,
                     onClick = { onOpenDevSpace(VyboraDev.devSpaceIndex) },
@@ -1124,6 +1124,25 @@ private fun GithubAvatar(
                 .build()
         }
     val fallback = fallbackRes?.let { painterResource(it) }
+    if (url.isBlank() && fallback != null) {
+        Box(
+            contentAlignment = Alignment.Center,
+            modifier =
+                modifier
+                    .size(size)
+                    .clip(CircleShape)
+                    .background(Color(0xFF0B0914))
+                    .border(1.dp, Color(0xFF7C2AE8).copy(alpha = 0.65f), CircleShape),
+        ) {
+            Icon(
+                painter = fallback,
+                contentDescription = null,
+                tint = Color.Unspecified,
+                modifier = Modifier.fillMaxSize().padding(7.dp),
+            )
+        }
+        return
+    }
     Box(
         modifier =
             modifier
