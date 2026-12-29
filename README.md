@@ -1,87 +1,66 @@
 <div align="center">
 
-# VYBORA
-**Developed by Nilesh Kumar Nayak** · *Forked from [Mochy Music](https://github.com/realidkroo/mochy-music) by realidkroo (GPL-3.0)*
+# VYBORA Music
+**Developed & Maintained by [Nilesh Kumar Nayak](https://github.com/nilesshkumarnayak-bot)** · *Open-Source Android Music Player (GPL-3.0)*
 
-<sub>VYBORA is a sleek, modern, privacy-friendly Android music player customized and maintained by Nilesh Kumar Nayak, built on top of the open-source Mochy Music project.</sub>
+<sub>Sleek, modern, privacy-friendly Android music player built with Kotlin & Material You — forked from <a href="https://github.com/realidkroo/mochy-music">Mochy Music</a>.</sub>
 
 </div>
 
 ---
 
-<img width="1799" height="927" alt="Frame 420" src="https://github.com/user-attachments/assets/27c15815-ac02-4785-99b8-9dc9d7ffd4a2" />
+<img width="1799" height="927" alt="VYBORA Music Banner" src="https://github.com/user-attachments/assets/27c15815-ac02-4785-99b8-9dc9d7ffd4a2" />
 
 <div align="center">
 
-  <sub>What is Mochy Music (the upstream project)? its a sleek modern cool music player for android, open source, packed with features and doesn’t collect ur data >_< !!</sub>
-  <br/>
 <p align="center">
-<a href="https://trendshift.io/repositories/305501?utm_source=repository-badge&amp;utm_medium=badge&amp;utm_campaign=badge-repository-305501" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/repositories/305501" alt="realidkroo%2FMochy-Music | Trendshift" width="250" height="55"/>
-</a>
-
-<br/>
-<p align="center">
-
-<a href="https://github.com/realidkroo/mochy-music/releases">
-    <img src="https://shieldcn.dev/github/downloads/realidkroo/mochy-music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=fab387" alt="Downloads">
-</a>
-  <a href="https://github.com/realidkroo/mochy-music/stargazers">
-    <img src="https://shieldcn.dev/github/stars/realidkroo/mochy-music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=f9e2af" alt="Stars">
+  <a href="https://github.com/nilesshkumarnayak-bot/VYBORA-Music/releases">
+    <img src="https://img.shields.io/github/downloads/nilesshkumarnayak-bot/VYBORA-Music/total?style=for-the-badge&color=7c3aed&labelColor=111827" alt="Downloads">
   </a>
-  <a href="https://github.com/realidkroo/mochy-music/network/members">
-    <img src="https://shieldcn.dev/github/forks/realidkroo/mochy-music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=89b4fa" alt="Forks">
-      <a href="https://github.com/realidkroo/mochy-music/releases">
-    <img src="https://shieldcn.dev/badge/Android-8.0%2B-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logo=android&logoColor=94e2d5" alt="Android 8.0+">
+  <a href="https://github.com/nilesshkumarnayak-bot/VYBORA-Music/stargazers">
+    <img src="https://img.shields.io/github/stars/nilesshkumarnayak-bot/VYBORA-Music?style=for-the-badge&color=f59e0b&labelColor=111827" alt="Stars">
   </a>
-  <a href="https://github.com/realidkroo/mochy-music/releases/latest">
-    <img src="https://shieldcn.dev/github/release/realidkroo/mochy-music.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=cba6f7" alt="Release">
+  <a href="https://github.com/nilesshkumarnayak-bot/VYBORA-Music/network/members">
+    <img src="https://img.shields.io/github/forks/nilesshkumarnayak-bot/VYBORA-Music?style=for-the-badge&color=06b6d4&labelColor=111827" alt="Forks">
   </a>
-  <a href="https://www.figma.com/board/NWTElXRZ21LaaJotjuOe8D/Untitled?node-id=0-1&t=bMsq80RJXYybjXsh-1">
-    <img src="https://shieldcn.dev/badge/Roadmap-View-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logoColor=b4befe" alt="Roadmap">
+  <a href="https://github.com/nilesshkumarnayak-bot/VYBORA-Music/releases/latest">
+    <img src="https://img.shields.io/github/v/release/nilesshkumarnayak-bot/VYBORA-Music?style=for-the-badge&color=10b981&labelColor=111827" alt="Latest Release">
   </a>
-  <a href="https://discord.gg/4DAafDMxZb">
-  <img src="https://shieldcn.dev/badge/Discord-Join%20Server-313244.svg?mode=dark&radius=999&font=geist&split=true&height=28&fontSize=13&labelColor=1e1e2e&labelTextColor=ffffff&color=313244&valueColor=ffffff&logo=discord&logoColor=b4befe" alt="Mochy's Bar">
-</a>
-
-</a>
+  <a href="https://github.com/nilesshkumarnayak-bot/VYBORA-Music/blob/main/LICENSE">
+    <img src="https://img.shields.io/github/license/nilesshkumarnayak-bot/VYBORA-Music?style=for-the-badge&color=6366f1&labelColor=111827" alt="GPL-3.0 License">
+  </a>
+  <img src="https://img.shields.io/badge/Android-8.0%2B-34d399?style=for-the-badge&logo=android&logoColor=white&labelColor=111827" alt="Android 8.0+">
 </p>
+
 </div>
 
-
-> [!WARNING]
-> Mochy is still in beta, expect some bugs! Reporting them helps a lot.
-
-> [!WARNING]
-> Only download from here or [Mochy web](https://mochy.fun) if you are visiting or from [Mochy.app-inpersonator](https://mochy.app) **This is not our site!!! if you are the owner please contact me, that just blatant mispersonating.. We DONT provide Flac/Hi res sources OFFICIALLY!**
-
-**Full documentation:** [mochy.fun/wiki](https://mochy.fun/wiki/),
+> [!NOTE]
+> **VYBORA Music** is open-source software licensed under **GNU GPL-3.0**, forked from [Mochy Music](https://github.com/realidkroo/mochy-music) with custom branding, splash, icon assets, and GitHub Releases integration.
 
 ---
 
-## Hhhh-how to install? :3
+## Installation
 
-1. On your phone, open the [latest release](https://github.com/realidkroo/mochy-music/releases/latest).
-2. Download the `.apk` that matches your phone. If you are not sure, pick **arm64**, that is almost every phone from the last 8 years. The **universal** one works everywhere but is bigger.
-3. Open the downloaded file. Android will ask you to allow installs from your browser or file manager, say yes (you can turn it off again after).
-4. Open Mochy. It walks you through a username, importing (you can skip it) and a blur check. No account needed to start listening.
+1. Open the [latest release](https://github.com/nilesshkumarnayak-bot/VYBORA-Music/releases/latest) on your Android device.
+2. Download the `.apk` matching your device architecture (**arm64** for almost all modern phones, or **universal** for any architecture).
+3. Open the downloaded `.apk` and allow installation from your browser or file manager.
+4. Launch **VYBORA** and start listening right away — no account required.
 
-Updating works the same way: install the new apk over the old one and your library stays. Mochy also tells you inside the app when there is a new one.
-
-| Build | Use it when |
+| Build | When to use |
 |---|---|
-| **arm64** | Almost every phone. Pick this one. |
-| **Universal** | You are not sure, or you use an emulator. Bigger. |
-| **F-Droid flavor** | You want no self-update permission and no Play Services. |
+| **arm64** | Recommended for almost every modern Android phone. |
+| **Universal** | Works on all architectures and emulators (larger file size). |
+| **F-Droid flavor** | Build without self-update permission or Play Services. |
 
 > [!TIP]
-> Only download Mochy from the releases page of this repo. A random mediafire or telegram link could be a modified app, and then your logins would not be safe, pls avoid those.
+> Always download official APKs directly from the [Releases](https://github.com/nilesshkumarnayak-bot/VYBORA-Music/releases) page of this repository.
 
 > [!NOTE]
-> Mochy officially supports Android 8.0 and newer. Android 7 works unofficially.
+> Officially supports **Android 8.0+** (Android 7 works unofficially).
 
 ---
 
-## Some Prview
+## Preview
 
 <img width="1799" height="927" alt="Frame 289" src="https://github.com/user-attachments/assets/c4c122ed-b86c-44e4-a618-417f5287bc98" />
 <img width="1799" height="927" alt="Frame 287" src="https://github.com/user-attachments/assets/186be8ac-ff3e-4e2a-ab7e-ae80bc9da7e7" />
@@ -155,8 +134,8 @@ You only need this if you want to change the code. If you just want to use the a
 ### Steps
 
 ```bash
-git clone https://github.com/realidkroo/mochy-music.git
-cd mochy-music
+git clone https://github.com/nilesshkumarnayak-bot/VYBORA-Music.git
+cd VYBORA-Music
 ```
 
 1. Open the folder in Android Studio once and let it finish syncing. This also creates `local.properties` with your SDK path.
@@ -207,7 +186,7 @@ Never commit your keys. Libre.fm works without any key.
 - `Unresolved reference` or Hilt errors that make no sense: delete the `build/` folders and `.gradle/` and build again.
 - Stuck or weird Gradle: `./build.sh -k`, then try again.
 - Wrong Java: make sure Gradle uses JDK 21 (Android Studio → Settings → Build Tools → Gradle → Gradle JDK).
-- Still stuck? Open an [issue](https://github.com/realidkroo/mochy-music/issues) with the error text.
+- Still stuck? Open an [issue](https://github.com/nilesshkumarnayak-bot/VYBORA-Music/issues) with the error text.
 
 ---
 
@@ -216,14 +195,14 @@ Never commit your keys. Libre.fm works without any key.
 Want to send a fix? Read [CONTRIBUTING](.github/CONTRIBUTING.md) first. The short version:
 
 1. Fork, make a short branch, keep one fix or feature per pull request.
-2. Match the code around you, and guard newer Android APIs with `SDK_INT` (Mochy supports Android 8+).
+2. Match the code around you, and guard newer Android APIs with `SDK_INT` (VYBORA supports Android 8+).
 3. Don't trade a feature or animation for speed. Show before/after screenshots for UI changes.
 4. Test it on a device, then open the pull request.
 
 > [!NOTE]
 > AI written code is fine, blind AI slop is not. Read it, run it and understand it before you send it.
 
-Found a bug? Report it on [issues](https://github.com/realidkroo/mochy-music/issues) with your Mochy version, Android version, device, and what happened. Logs (`adb logcat`) and a screenshot help a lot.
+Found a bug? Report it on [issues](https://github.com/nilesshkumarnayak-bot/VYBORA-Music/issues) with your VYBORA version, Android version, device, and what happened. Logs (`adb logcat`) and a screenshot help a lot.
 
 ---
 
@@ -284,15 +263,15 @@ These are the open source apis and server we get gets its lyrics, streams and da
 ---
 ## Star History
 
-<a href="https://www.star-history.com/?repos=realidkroo%2Fmochy-music&type=date&legend=top-left">
+<a href="https://www.star-history.com/?repos=nilesshkumarnayak-bot%2FVYBORA-Music&type=date&legend=top-left">
  <picture>
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=realidkroo/mochy-music&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=realidkroo/mochy-music&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=realidkroo/mochy-music&type=date&legend=top-left" />
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=nilesshkumarnayak-bot/VYBORA-Music&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=nilesshkumarnayak-bot/VYBORA-Music&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=nilesshkumarnayak-bot/VYBORA-Music&type=date&legend=top-left" />
  </picture>
 </a>
 
 <div align="center">
-  <sub>star the repo plssss apreciate it!!!!!</sub>
+  <sub>If VYBORA Music helps or inspires you, consider giving it a ⭐ on GitHub!</sub>
 </div>
 
